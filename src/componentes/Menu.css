@@ -1,0 +1,14 @@
+.Menu {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.Menu a {
+  color: white;
+  text-decoration: none;
+  padding: 15px 22px;
+}
+
+.Menu a:hover {
+  background-color: #1f5448;
+}

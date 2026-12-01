@@ -1,0 +1,58 @@
+.luces {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 25px;
+  text-align: center;
+  background-color: #0e1c2b;
+  color: #f5f8fa;
+  border-radius: 0 25px 0 25px;
+}
+
+.luces h2 {
+  margin-bottom: 8px;
+  color: #f5f8fa;
+}
+
+.luces-arbol {
+  font-size: 90px;
+  margin: 15px 0 5px;
+}
+
+.luces-focos {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.luces-foco {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  transition: background-color 0.3s;
+}
+
+.luces-botones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.luces-botones button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  background-color: #8fd0bf;
+  color: #0e1c2b;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.luces-botones button:hover {
+  background-color: #b4e3d6;
+}
+
+.luces-mensaje {
+  margin-top: 18px;
+}

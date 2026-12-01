@@ -1,0 +1,22 @@
+.carrusel {
+  max-width: 750px;
+  margin: 0 auto;
+  border-bottom: 5px solid #2c6e5e;
+}
+
+.carrusel img {
+  height: 380px;
+  object-fit: cover;
+}
+
+.leyenda {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 40px 20px 35px;
+  color: white;
+  font-family: Georgia, serif;
+  font-size: 24px;
+  background: linear-gradient(transparent, rgba(14, 28, 43, 0.85));
+}

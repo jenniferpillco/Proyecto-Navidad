@@ -1,0 +1,70 @@
+.contenedor {
+  max-width: 1100px;
+  min-height: 100vh;
+  margin: 0 auto;
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  grid-template-columns: 75% 25%;
+  grid-template-areas:
+    'titulo titulo'
+    'menu menu'
+    'contenido redes'
+    'footer footer';
+  background-color: #f5f8fa;
+}
+
+.titulo {
+  grid-area: titulo;
+  background-color: #0e1c2b;
+  color: #f5f8fa;
+  padding: 35px 30px;
+}
+
+.menu {
+  grid-area: menu;
+  background-color: #2c6e5e;
+}
+
+.contenido {
+  grid-area: contenido;
+  padding: 30px;
+}
+
+.redes {
+  grid-area: redes;
+  background-color: #e8f0f6;
+  padding: 30px 20px;
+}
+
+.footer {
+  grid-area: footer;
+  background-color: #0e1c2b;
+  color: #dce8f1;
+  text-align: center;
+  padding: 25px;
+}
+
+.bienvenida {
+  max-width: 600px;
+  margin-bottom: 30px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.fila-tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+@media (max-width: 800px) {
+  .contenedor {
+    grid-template-columns: 100%;
+    grid-template-areas:
+      'titulo'
+      'menu'
+      'contenido'
+      'redes'
+      'footer';
+  }
+}
